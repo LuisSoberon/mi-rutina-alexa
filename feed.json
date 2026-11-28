@@ -1,7 +1,11 @@
 {
-  "uid": "urn:uuid:154d2697-a1b4-48e2-9d1d-3a5a02fc3e57",
-  "updateDate": "2026-11-28T03:59:48Z",
-  "titleText": "Mi rutina nocturna",
-  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras: ningún cargo llegó a sus tarjetas de Scotiabank, HeyBanco, BBVA, Banamex, Nu ni Liverpool, y tampoco hubo pedidos nuevos en línea. Parece que Cancún lo tiene demasiado entretenido como para gastar, señor; su cartera descansa por esta noche. Si no reconoce alguna compra, puede levantar una aclaración mañana. Que descanses.",
-  "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
+  "items": [
+    {
+      "uid": "urn:uuid:cf6792a2-9285-4d19-b44e-f1627529efb8",
+      "updateDate": "2026-11-28T14:59:34Z",
+      "titleText": "Mi rutina matutina",
+      "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: apenas el 1% del límite semanal gratuito. El límite se reinicia el 4 de diciembre a las 19:42. Semana nueva, contador casi en cero: a este ritmo, el límite ni se entera de que existe.\n\nFechas de pago: no llegó ningún estado de cuenta nuevo. Le recuerdo lo que se acerca: el martes 1 de diciembre, el pago de su tarjeta Scotiabank y el pago de los boletos de Kari; el miércoles 2 de diciembre, Liverpool, 79 pesos, y el mínimo de Scotiabank, 2,500 pesos.\n\nQue tengas buen día.\n",
+      "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
+    }
+  ]
 }
