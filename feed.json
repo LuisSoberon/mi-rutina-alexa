@@ -1,11 +1,7 @@
 {
-  "items": [
-    {
-      "uid": "urn:uuid:cf6792a2-9285-4d19-b44e-f1627529efb8",
-      "updateDate": "2026-11-28T14:59:34Z",
-      "titleText": "Mi rutina matutina",
-      "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: apenas el 1% del límite semanal gratuito. El límite se reinicia el 4 de diciembre a las 19:42. Semana nueva, contador casi en cero: a este ritmo, el límite ni se entera de que existe.\n\nFechas de pago: no llegó ningún estado de cuenta nuevo. Le recuerdo lo que se acerca: el martes 1 de diciembre, el pago de su tarjeta Scotiabank y el pago de los boletos de Kari; el miércoles 2 de diciembre, Liverpool, 79 pesos, y el mínimo de Scotiabank, 2,500 pesos.\n\nQue tengas buen día.\n",
-      "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
-    }
-  ]
+  "uid": "urn:uuid:decce904-5cd6-484f-8d2c-3c053462ca09",
+  "updateDate": "2026-11-29T02:59:50Z",
+  "titleText": "Mi rutina nocturna",
+  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Solo una compra confirmada por el banco: Scotiabank, Apple punto com, 529 pesos. Total gastado hoy: 529 pesos. No hubo compras del día anterior pendientes ni pedidos nuevos en línea. Siguen pendientes de confirmación en el banco los pedidos de Amazon del 26 de noviembre: el monitor BenQ de 9,617 pesos con 31 centavos y el Echo Show 11 de 2,980 pesos con 69 centavos. Un sábado tranquilo para la cartera, señor: solo Apple pasó a saludar con su cargo mensual. Que descanses.",
+  "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
