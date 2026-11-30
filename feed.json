@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:909d68dc-4b61-4051-b72f-4f219a65a65d",
-  "updateDate": "2026-11-29T15:00:01Z",
-  "titleText": "Mi rutina matutina",
-  "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Tokens: usas el 3% del límite semanal gratuito, y se reinicia el viernes 4 de diciembre a las 7:42 de la noche. A ese ritmo, el contador apenas ha abierto los ojos. Pagos: el martes 1 de diciembre toca el pago de los boletos de Kari, y el miércoles 2 de diciembre, Liverpool, 79 pesos. De Scotiabank, recuerda: ya pagaste 6,251 pesos con 58 centavos el 27 de noviembre, así que verifica en la app que el estado de noviembre quedó en cero antes de pagar algo el 1 de diciembre. Que tengas buen día.",
+  "uid": "urn:uuid:5386843f-7782-48a2-ae9c-1e5c804f92bd",
+  "updateDate": "2026-11-30T04:01:20Z",
+  "titleText": "Mi rutina nocturna",
+  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. HeyBanco, terminación 8230: Parco Zapopan, 18 pesos, a las 5 de la tarde. Total gastado hoy: 18 pesos. Siguen pendientes de confirmación en el banco tus pedidos de Amazon del 26 de noviembre: el monitor BenQ de 9,617 pesos con 31 centavos y el Echo Show 11 de 2,980 pesos con 69 centavos; también siguen en seguimiento pedidos anteriores de Amazon y de Mercado Libre. El regreso de Cancún salió barato, señor: solo el estacionamiento. Que descanses.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
