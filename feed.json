@@ -1,7 +1,7 @@
 {
- "uid": "urn:uuid:c642831e-b325-4fda-8530-cb29a6bf7e04",
- "updateDate": "2026-12-02T04:00:17Z",
- "titleText": "Mi rutina nocturna",
- "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Una compra confirmada por el banco: Scotiabank, tarjeta terminada en 9186, Walmart, 867 pesos con 14 centavos. Total del día: 867 pesos con 14 centavos. Tus pedidos de Amazon del 26 de noviembre, el monitor BenQ de 9,617 pesos con 31 centavos y el Echo Show de 2,980 pesos con 69 centavos, siguen pendientes de confirmación en el banco. Un solo cargo y del súper, señor: la alacena pidió refuerzos y el resto de sus pedidos sigue en el limbo bancario, bajo vigilancia. Que descanses.",
- "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
+  "uid": "urn:uuid:428fbd83-9c31-4885-aa0c-7f66c9bfb2b3",
+  "updateDate": "2026-12-02T13:57:57Z",
+  "titleText": "Mi rutina matutina",
+  "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: 8% del límite semanal gratuito, y se reinicia el viernes 4 de diciembre a las 6:42 de la tarde. Vas sobrado, señor: a este ritmo el límite ni se entera de que existes.\n\nFechas de pago: hoy vence Liverpool Visa, 79 pesos, que sale del fondo TDC, como siempre. Y un recordatorio con estilo: el mínimo de Scotiabank de 2,500 pesos que vencía hoy ya quedó cubierto con tu pago de 6,251.58 pesos del 27 de noviembre. No lo pagues dos veces; solo verifica en la app que el estado de noviembre quedó en cero.\n\nLos boletos de Kari vencían ayer, 1 de diciembre. Si aún no quedaron liquidados, hoy es buen día para cerrar ese pendiente.\n\nQue tengas buen día.",
+  "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
