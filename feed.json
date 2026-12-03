@@ -1,7 +1,1 @@
-{
-  "uid": "urn:uuid:6b1db9c8-884f-4104-ab03-53e5b4fccbf4",
-  "updateDate": "2026-12-03T03:57:47Z",
-  "titleText": "Mi rutina nocturna",
-  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras: ningún banco reportó cargos y no llegó ningún pedido nuevo en línea. Pedidos pendientes de confirmación en el banco: Amazon, monitor BenQ de $9,617.31 y Echo Show 11 de $2,980.69, del 26 de noviembre; Amazon del 23 de noviembre por $1,128.50 y $600.00; Amazon del 13 de noviembre por $315.92, $1,032.50 y $582.35; y dos pedidos de Mercado Libre del 13 y 15 de noviembre con monto no visible en el correo. Una noche tranquila para su cartera, señor; los pendientes siguen esperando su confirmación. Que descanses.",
-  "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
-}
+{"uid": "urn:uuid:2d9907f6-9a78-430c-8baf-2ce417a0fae3", "updateDate": "2026-12-03T14:00:15Z", "titleText": "Mi rutina matutina", "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: vas en 10% del límite semanal gratuito, así que de momento el grifo está más que abierto. El límite se reinicia mañana, viernes 4 de diciembre, a las 18:42.\n\nFechas de pago: el pago de $79 de Liverpool venció ayer; el corte de la tarjeta es el lunes 7 de diciembre, así que aún estás a tiempo de dejarlo en orden. De Scotiabank no hay novedades por correo; recuerda verificar en la app que noviembre quedó en cero antes de pagar de nuevo.\n\nQue tengas buen día.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}
