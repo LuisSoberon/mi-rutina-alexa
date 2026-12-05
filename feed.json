@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:f0d9e973-3e69-4fbd-8772-8243de830e9d",
-  "updateDate": "2026-12-04T14:03:38Z",
-  "titleText": "Mi rutina matutina",
-  "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: 12% del límite semanal gratuito, y el límite se reinicia hoy a las 6:42 de la tarde. Vas con amplio margen, señor.\n\nFechas de pago: no llegaron estados de cuenta nuevos de Liverpool ni de Scotiabank. El corte de Liverpool es el lunes 7 de diciembre, y los $79 que vencían el miércoles 2, si aún no los has cubierto, conviene dejarlos listos antes del corte. De Scotiabank, sigue pendiente verificar en la app que noviembre quedó en $0 antes de pagar de nuevo.\n\nQue tengas buen día.",
+  "uid": "urn:uuid:925ecad3-dfde-48b0-9b4f-e8b9224a1573",
+  "updateDate": "2026-12-05T03:57:33Z",
+  "titleText": "Mi rutina nocturna",
+  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras: ningún cargo en tus tarjetas y ningún pedido en línea. Un día de tregua para la cartera, señor; hasta el fondo de abundancia respira tranquilo. Que descanses.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
