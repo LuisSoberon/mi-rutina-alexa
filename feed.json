@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:392ac17a-daae-49dd-8b3d-1cefda2cf3e1",
-  "updateDate": "2026-12-05T16:00:16Z",
-  "titleText": "Mi rutina matutina",
-  "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: apenas el 1% de tu límite semanal gratuito. El límite se reinicia el viernes 11 de diciembre a las 18:42. Vas sobrado, señor; a este ritmo el límite ni se entera de que existes.\n\nFechas de pago: el corte de tu Liverpool Visa es el lunes 7 de diciembre. Nada nuevo por correo de Liverpool ni de Scotiabank desde ayer.\n\nQue tengas buen día.",
+  "uid": "urn:uuid:c8dc410c-832f-4075-b2b6-a92924888492",
+  "updateDate": "2026-12-06T03:58:04Z",
+  "titleText": "Mi rutina nocturna",
+  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Con tu tarjeta HeyBanco terminación 8230: Uber, 349 pesos con 95 centavos, a las 12:19; Parco, 18 pesos, a las 16:05; Oxxo, 53 pesos, a las 19:27. Total gastado hoy: 420 pesos con 95 centavos. Su tarjeta Hey hoy trabajó más que yo, señor: tres compras y ni un solo drama. Que descanses.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
