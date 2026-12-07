@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:c807139c-ab63-468f-98b9-f0b70b42d7f4",
-  "updateDate": "2026-12-06T15:58:26Z",
-  "titleText": "Mi rutina matutina",
-  "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nLímite semanal: llevas usado solo el 3% de tu límite semanal gratuito; se reinicia el viernes 11 de diciembre a las 6:42 de la tarde. A este ritmo, el límite ni se entera de que existes.\n\nFechas de pago: mañana, lunes 7 de diciembre, es el corte de tu tarjeta Liverpool Visa. Nada nuevo por correo de Liverpool ni de Scotiabank desde ayer, así que no hay sorpresas en la bandeja.\n\nQue tengas buen día.",
+  "uid": "urn:uuid:09782837-f770-4883-8a42-39cff3230179",
+  "updateDate": "2026-12-07T03:58:07Z",
+  "titleText": "Mi rutina nocturna",
+  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras: ningún cargo de Scotiabank, HeyBanco, BBVA, Banamex, Nu ni Liverpool, y tampoco pedidos nuevos en Amazon o Mercado Libre. Total gastado hoy: $0.00. Una noche de tregua para la cartera, señor: ni un peso se atrevió a salir hoy. Si no reconoce alguna compra, puede levantar una aclaración mañana. Que descanses.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
