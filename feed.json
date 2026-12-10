@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:84205630-ec22-4123-a44e-6da0a13f5b47",
-  "updateDate": "2026-12-10T03:57:57.000Z",
-  "titleText": "Mi rutina nocturna",
-  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras: no llegó ningún cargo de Scotiabank, HeyBanco, BBVA, Banamex, Nu ni Liverpool, y tampoco hubo pedidos en línea. Total gastado hoy: $0. Una noche tranquila para la cartera, señor; hasta las tarjetas parecen haberse tomado el día libre. Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Que descanses.",
+  "uid": "urn:uuid:6590822b-fb86-44aa-af1d-f594a6e7fa4b",
+  "updateDate": "2026-12-10T13:58:00Z",
+  "titleText": "Mi rutina matutina",
+  "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Límite semanal: vas en 12 por ciento del límite semanal gratuito, y se reinicia mañana, viernes 11 de diciembre, a las 18:42. Vas sobrado, ni el fantasma del límite se asoma. Fechas de pago: Liverpool Visa terminación 5197, llegó el estado de cuenta con corte al 7 de diciembre. Saldo al corte 79 pesos, pago mínimo 30 pesos, pago para no generar intereses 79 pesos, y fecha límite 1 de enero de 2027. Esos 79 pesos siguen ahí, así que conviene liquidarlos antes del primero de enero. Palacio, tarjeta terminación 9493: hoy, jueves 10 de diciembre, vence su pago; el correo no traía el monto, revísalo en la app. Scotiabank sin novedades. No pude revisar tu calendario esta mañana porque Google pausó las consultas por cuota. Que tengas buen día.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
