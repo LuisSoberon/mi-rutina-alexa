@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:a3e5fa15-1b4e-4997-8ae4-1f8564ab6ec9",
-  "updateDate": "2026-12-11T03:57:54Z",
-  "titleText": "Mi rutina nocturna",
-  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Scotiabank, terminación 9186: Walmart, 870 pesos; CFE, cargo automático de luz, 1,249 pesos. Total gastado hoy: 2,119 pesos. Sin pedidos en línea ni cancelaciones. Seguro del carro, BBVA: Sin respuesta de BBVA todavía. La luz y el súper, el dúo infalible de cada quincena; al menos hoy el Walmart no te cobró la luz también. Que descanses.",
+  "uid": "urn:uuid:a8a293fc-6fd1-44e8-af32-397738457783",
+  "updateDate": "2026-12-11T13:57:23Z",
+  "titleText": "Mi rutina matutina",
+  "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nLímite semanal: llevas usado el 17 por ciento de tu límite semanal gratuito, así que vas con calma, como quien guarda balas para el fin de semana. Se reinicia hoy, viernes 11 de diciembre, a las 18:42.\n\nFechas de pago: no hay estados de cuenta nuevos desde ayer. En tu calendario se acercan tres pagos: el lunes 14 de diciembre, pago de tu TDC Bancomer; y el martes 15, pago del crédito Liverpool y de tu TDC HeyBanco. Y un pendiente de ayer: el pago de la tarjeta Palacio venció ayer, 10 de diciembre, y el correo no traía el monto, así que conviene revisarlo en la app.\n\nQue tengas buen día.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
