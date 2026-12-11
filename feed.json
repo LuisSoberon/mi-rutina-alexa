@@ -1,7 +1,7 @@
 {
-  "uid": "urn:uuid:6590822b-fb86-44aa-af1d-f594a6e7fa4b",
-  "updateDate": "2026-12-10T13:58:00Z",
-  "titleText": "Mi rutina matutina",
-  "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Límite semanal: vas en 12 por ciento del límite semanal gratuito, y se reinicia mañana, viernes 11 de diciembre, a las 18:42. Vas sobrado, ni el fantasma del límite se asoma. Fechas de pago: Liverpool Visa terminación 5197, llegó el estado de cuenta con corte al 7 de diciembre. Saldo al corte 79 pesos, pago mínimo 30 pesos, pago para no generar intereses 79 pesos, y fecha límite 1 de enero de 2027. Esos 79 pesos siguen ahí, así que conviene liquidarlos antes del primero de enero. Palacio, tarjeta terminación 9493: hoy, jueves 10 de diciembre, vence su pago; el correo no traía el monto, revísalo en la app. Scotiabank sin novedades. No pude revisar tu calendario esta mañana porque Google pausó las consultas por cuota. Que tengas buen día.",
+  "uid": "urn:uuid:a3e5fa15-1b4e-4997-8ae4-1f8564ab6ec9",
+  "updateDate": "2026-12-11T03:57:54Z",
+  "titleText": "Mi rutina nocturna",
+  "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Scotiabank, terminación 9186: Walmart, 870 pesos; CFE, cargo automático de luz, 1,249 pesos. Total gastado hoy: 2,119 pesos. Sin pedidos en línea ni cancelaciones. Seguro del carro, BBVA: Sin respuesta de BBVA todavía. La luz y el súper, el dúo infalible de cada quincena; al menos hoy el Walmart no te cobró la luz también. Que descanses.",
   "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
 }
