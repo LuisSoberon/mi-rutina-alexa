@@ -1,7 +1,1 @@
-{
-  "uid": "urn:uuid:a8a293fc-6fd1-44e8-af32-397738457783",
-  "updateDate": "2026-12-11T13:57:23Z",
-  "titleText": "Mi rutina matutina",
-  "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nLímite semanal: llevas usado el 17 por ciento de tu límite semanal gratuito, así que vas con calma, como quien guarda balas para el fin de semana. Se reinicia hoy, viernes 11 de diciembre, a las 18:42.\n\nFechas de pago: no hay estados de cuenta nuevos desde ayer. En tu calendario se acercan tres pagos: el lunes 14 de diciembre, pago de tu TDC Bancomer; y el martes 15, pago del crédito Liverpool y de tu TDC HeyBanco. Y un pendiente de ayer: el pago de la tarjeta Palacio venció ayer, 10 de diciembre, y el correo no traía el monto, así que conviene revisarlo en la app.\n\nQue tengas buen día.",
-  "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
-}
+[{"uid": "urn:uuid:f9edeaad-5431-4756-9de5-203be2c05022", "updateDate": "2026-12-12T03:57:45Z", "titleText": "Mi rutina nocturna", "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. HeyBanco terminación 8230: CONEKTA*PARCO ZAPOPAN JAL, $18.00 a las 16:21; y CONEKTA*PARCO ZAPOPAN JAL, $38.00 a las 17:25. Total gastado hoy: $56.00. Seguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Día de estacionamiento, señor: Parco cobró dos veces, pero al menos no fue Liverpool en La Nocturna. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}]
