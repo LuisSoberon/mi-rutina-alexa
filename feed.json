@@ -1,1 +1,9 @@
-[{"uid": "urn:uuid:7bb67175-0ea5-4dda-9369-72fdf81c81a7", "updateDate": "2026-12-14T13:56:10Z", "titleText": "Mi rutina matutina", "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nLímite semanal: vas en 8 por ciento del límite semanal gratuito. Se reinicia el viernes 18 de diciembre a las 6:43 de la tarde, hora de tu zona. Amplio margen, señor: hoy el sistema no es el que necesita café.\n\nFechas de pago: llegó el estado de cuenta de diciembre de tu Scotiabank terminación 9186. Pago mínimo: 2,500 pesos. Fecha límite: 4 de enero de 2027. El correo no trae el monto para no generar intereses, ese queda en el PDF adjunto. Además, según tus fechas registradas, hoy 14 de diciembre vence Bancomer, y mañana 15 vencen Liverpool y HeyBanco. Hoy no pude consultar tu calendario por un límite temporal de consultas, así que esas dos fechas van de tu registro, no de una lectura de hoy.\n\nViajes: tu vuelo Viva quedó confirmado, código JD962Z. Sábado 30 de enero, 6:03 de la mañana, Guadalajara a Ciudad de México, vuelo VB1057; regreso domingo 31 de enero, 1:10 de la tarde, vuelo VB1062. Tarifa Zero, solo artículo personal, y el check-in en línea abre 72 horas antes. Escapada breve, ejecución precisa, muy de su estilo.\n\nQue tengas buen día.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}]
+[
+  {
+    "uid": "urn:uuid:6a8388a0-aea7-469b-b438-d22a1396e28e",
+    "updateDate": "2026-12-15T04:00:09.0Z",
+    "titleText": "Mi rutina nocturna",
+    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Scotiabank, tarjeta terminación 9186: cargo automático de Netflix, 369 pesos, hoy 14 de diciembre, con aviso a las 3:45 de la madrugada. Netflix cobró puntual, como buen mayordomo; ojalá todos fueran tan ordenados. No hubo pedidos en línea ni cancelaciones hoy. Total del día según los correos recibidos: 369 pesos. Seguro del carro, BBVA: sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.",
+    "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
+  }
+]
