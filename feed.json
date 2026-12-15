@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:6a8388a0-aea7-469b-b438-d22a1396e28e",
-    "updateDate": "2026-12-15T04:00:09.0Z",
-    "titleText": "Mi rutina nocturna",
-    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Scotiabank, tarjeta terminación 9186: cargo automático de Netflix, 369 pesos, hoy 14 de diciembre, con aviso a las 3:45 de la madrugada. Netflix cobró puntual, como buen mayordomo; ojalá todos fueran tan ordenados. No hubo pedidos en línea ni cancelaciones hoy. Total del día según los correos recibidos: 369 pesos. Seguro del carro, BBVA: sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.",
+    "uid": "urn:uuid:8cb52087-3e1a-4f1e-be70-a2f8c448c66a",
+    "updateDate": "2026-12-15T13:59:28.0Z",
+    "titleText": "Mi rutina matutina",
+    "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Uso de tokens: llevas el 10 por ciento de tu límite semanal gratuito, que se reinicia el viernes 18 de diciembre a las 6:43 de la tarde. Vamos holgados, señor; ni de cerca hace falta racionar la genialidad. Fechas de pago: hoy, martes 15 de diciembre, vencen el pago de tu crédito Liverpool y el de tu tarjeta HeyBanco, según tu calendario. Dos pagos el mismo día: eficiencia británica, aunque la cartera opine otra cosa. Que tengas buen día.",
     "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
   }
 ]
