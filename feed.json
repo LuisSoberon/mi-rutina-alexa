@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:69c04a1b-bf73-4778-90c5-0467e96130d8",
-    "updateDate": "2026-12-19T15:57:25Z",
-    "titleText": "Mi rutina matutina",
-    "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: vas en 0 por ciento del límite semanal gratuito; se reinicia el viernes 25 de diciembre a las 6:43 de la tarde. Tan vacío que hasta el servidor bostezó, señor; el sábado promete ser tranquilo.\n\nFechas de pago: no llegó nada nuevo de Liverpool Visa ni de Scotiabank. Sí llegó ayer tu estado de cuenta BBVA del periodo de diciembre, y en tu calendario el corte de tu tarjeta BBVA cae el miércoles 23 de diciembre, para que lo tengas en el radar.\n\nQue tengas buen día.",
+    "uid": "urn:uuid:710c2839-c113-4751-b928-dcd50e948420",
+    "updateDate": "2026-12-20T04:00:33Z",
+    "titleText": "Mi rutina nocturna",
+    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras según los correos que llegaron; total del día: cero pesos. Si hubo algún cargo en Nu o Banamex sin aviso por correo, no se refleja aquí. Tampoco entraron compras de ayer que faltaran por reportar, ni pedidos en línea, ni cancelaciones. Seguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Una noche sin gastar, señor: la cartera también merece descanso, aunque BBVA parece haberlo tomado demasiado en serio. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.",
     "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
   }
 ]
