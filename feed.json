@@ -1,9 +1,1 @@
-[
-  {
-    "uid": "urn:uuid:2ed93be5-7fb2-402c-ba0e-e0c1865badff",
-    "updateDate": "2026-12-20T15:59:41Z",
-    "titleText": "Mi rutina matutina",
-    "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Límite semanal: vas en el 8% del límite gratuito, y se reinicia el 25 de diciembre a las 6:43 de la tarde. Domingo tranquilo en los sistemas, señor: margen de sobra. Y ojo con el reloj: tu función de Avengers: Doomsday es hoy a las 10:45 en Cinépolis VIP Galerías Santa Anita. Que tengas buen día.",
-    "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
-  }
-]
+[{"uid": "urn:uuid:a6b2f761-60f2-4124-93f8-174b24e332be", "updateDate": "2026-12-21T03:55:55Z", "titleText": "Mi rutina nocturna", "mainText": "Buenas noches, Luis. Estas son tus compras de hoy.\nHoy no hubo compras registradas en los correos de tus bancos, ni pedidos en línea, ni compras del día anterior que faltaran por reportar. Total del día: 0 pesos, según los correos que llegaron; si hubo algún cargo en Nu o Banamex sin aviso por correo, no se refleja aquí.\nSeguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio.\nUn domingo financieramente impecable, señor: ni la tarjeta se despeinó. Si no reconoces alguna compra, puedes levantar una aclaración mañana.\nQue descanses.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}]
