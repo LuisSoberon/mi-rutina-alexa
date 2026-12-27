@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:7177a8ed-c1b1-4563-a584-cc821a1586b5",
-    "updateDate": "2026-12-26T16:00:11Z",
-    "titleText": "Mi rutina matutina",
-    "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Uso de tokens: vas en 3% del límite semanal gratuito; se reinicia el 1 de enero a las 6:43 de la tarde, hora del centro. Recién reiniciado y ya con moño aflojado: hoy el límite ni se despeina. Fechas de pago: tienes marcado el pago de tu tarjeta Scotiabank el 1 de enero; según tu estado de diciembre, el pago mínimo es de 2,500 pesos y la fecha límite es el 4 de enero de 2027. Salud: los datos de Apple Health del 25 y 26 de diciembre aún no están sincronizados, así que no puedo confirmar si hubo entrenamiento en esa ventana; no lo tomo como cero. Que tengas buen día.",
+    "uid": "urn:uuid:83919040-3322-479a-bbd5-883de89fad3a",
+    "updateDate": "2026-12-27T03:55:58Z",
+    "titleText": "Mi rutina nocturna",
+    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. HeyBanco terminación 8230: CONEKTA*PARCO ZAPOPAN JAL, $40.00, hoy 26 de diciembre a las 16:17. Total de hoy: $40.00, según los correos que llegaron; si hubo algún cargo en Nu o Banamex sin aviso por correo, no se refleja aquí. Compra del día anterior que no alcanzó a entrar en el reporte de ayer: HeyBanco terminación 8230, CONEKTA*PARCO ZAPOPAN JAL, $23.00, el 25 de diciembre a las 22:56. Seguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Día de estacionamiento, señor: Parco se llevó el protagonismo dos veces, pero la cartera salió casi intacta. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.",
     "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
   }
 ]
