@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:7c3ad033-5c02-4f0b-ad9e-2e106dc783a9",
-    "updateDate": "2026-12-27T15:56:31Z",
-    "titleText": "Mi rutina matutina",
-    "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Uso de tokens: vas en 7% del límite semanal gratuito; se reinicia el viernes 1 de enero a las 6:43 de la tarde, hora del centro. Domingo tranquilo y el límite también de descanso: ni cosquillas. Fechas de pago: ayer llegó tu estado de cuenta BBVA de diciembre de 2026; el correo no trae montos, vienen en el archivo protegido. Y en tu calendario sigue marcado el pago de tu tarjeta Scotiabank el 1 de enero; según tu estado de diciembre, el pago mínimo es de 2,500 pesos y la fecha límite es el 4 de enero de 2027. Salud: los datos de Apple Health del 26 y 27 de diciembre aún no están sincronizados, así que no puedo confirmar si hubo entrenamiento en esa ventana; no lo tomo como cero. Que tengas buen día.",
+    "uid": "urn:uuid:f2496f72-2fca-4c05-bd2c-d3ca2670c06d",
+    "updateDate": "2026-12-28T03:56:04Z",
+    "titleText": "Mi rutina nocturna",
+    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Scotiabank TDC terminación 9186: FRESKO VALLE IMPERIAL, $296.40, 18:22. Total del día: $296.40, según los correos que llegaron; si hubo algún cargo en Nu o Banamex sin aviso por correo, no se refleja aquí. Seguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Una compra dominical de supermercado, señor: modesta, ordenada y sin dramas en caja. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.",
     "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
   }
 ]
