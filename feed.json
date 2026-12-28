@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:f2496f72-2fca-4c05-bd2c-d3ca2670c06d",
-    "updateDate": "2026-12-28T03:56:04Z",
-    "titleText": "Mi rutina nocturna",
-    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Scotiabank TDC terminación 9186: FRESKO VALLE IMPERIAL, $296.40, 18:22. Total del día: $296.40, según los correos que llegaron; si hubo algún cargo en Nu o Banamex sin aviso por correo, no se refleja aquí. Seguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Una compra dominical de supermercado, señor: modesta, ordenada y sin dramas en caja. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.",
+    "uid": "urn:uuid:5969b9de-9d7d-4246-a514-d78dbf1c1086",
+    "updateDate": "2026-12-28T13:55:59.0Z",
+    "titleText": "Mi rutina matutina",
+    "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nLímite semanal: vas en 10% del límite semanal gratuito y se reinicia el 1 de enero a las 18:43. Un lunes con el tanque casi lleno, señor; casi sospechoso de lo bien que empezamos.\n\nFechas de pago: tienes marcado en tu calendario el Pago TDC Scotiabank el 1 de enero. Según el estado de cuenta de diciembre, el pago mínimo es de $2,500 y la fecha límite es el 4 de enero de 2027. Sin novedades nuevas de Liverpool Visa en tu correo desde ayer.\n\nQue tengas buen día.",
     "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
   }
 ]
