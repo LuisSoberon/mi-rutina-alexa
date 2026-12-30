@@ -1,9 +1,1 @@
-[
-  {
-    "uid": "urn:uuid:c91cce58-1330-4ee6-853f-f7a5917ecc83",
-    "updateDate": "2026-12-29T13:56:45Z",
-    "titleText": "Mi rutina matutina",
-    "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nLímite semanal: vas en 22% del límite semanal gratuito y se reinicia el 1 de enero a las 18:43. Buen margen para cerrar el año sin racionar ideas, señor; casi da gusto ver el tanque así.\n\nFechas de pago: se acerca el Pago TDC Scotiabank que tienes marcado en tu calendario el 1 de enero. Según el estado de cuenta de diciembre, el pago mínimo es de $2,500 y la fecha límite es el 4 de enero de 2027. Sin estados de cuenta nuevos de Liverpool Visa ni de Scotiabank en tu correo desde ayer.\n\nQue tengas buen día.",
-    "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
-  }
-]
+[{"uid": "urn:uuid:ae0bda26-d887-4e73-8ebd-f522abe422e1", "updateDate": "2026-12-30T04:00:06Z", "titleText": "Mi rutina nocturna", "mainText": "Buenas noches, Luis. Estas son tus compras de hoy. Hoy no hubo compras según los correos que llegaron; total del día: 0 pesos. Ni el OXXO se asomó, señor: la cartera tuvo día libre y, francamente, se lo merecía. Salud: caminata de 34 minutos, 1.24 kilómetros y unas 98 calorías quemadas; datos parciales del día, con 2,841 pasos registrados hasta ahora. Buen cierre, sin necesidad de fanfarria. Seguro del carro (BBVA): sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio. Si no reconoces alguna compra, puedes levantar una aclaración mañana. Que descanses.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}]
