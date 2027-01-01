@@ -1,1 +1,9 @@
-[{"uid": "urn:uuid:6cbba599-0ebb-48b6-8bd4-884c92e52672", "updateDate": "2026-12-31T13:56:31Z", "titleText": "Mi rutina matutina", "mainText": "Buenos días, Luis. Esta es tu rutina matutina.\n\nUso de tokens: vas en 29% de tu límite semanal gratuito, y se reinicia mañana, 1 de enero, a las 6:43 de la tarde. Margen de sobra para cerrar el año sin que tenga que racionarte las respuestas, señor.\n\nFechas de pago: tu calendario marca mañana, 1 de enero, el pago de tu TDC Scotiabank, pero Scotiabank ya confirmó ayer el recibo de 4,943.19 pesos en tu tarjeta terminación 9186, y la fecha límite de ese estado era el 4 de enero. El recordatorio de mañana parece ya atendido; solo valdría la pena verificar en la app que no quede saldo por cubrir. El corte de tu Liverpool cae el 7 de enero.\n\nÚltimo día del año y las cuentas llegando puntuales: así se despide un año, Luis, sin dejarle deudas al siguiente.\n\nQue tengas buen día.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}]
+[
+  {
+    "uid": "urn:uuid:cf947b0c-40b8-49f8-9b9e-f230f652e702",
+    "updateDate": "2027-01-01T04:00:08Z",
+    "titleText": "Mi rutina nocturna",
+    "mainText": "Buenas noches, Luis. Estas son tus compras de hoy.\n\nPedido en línea: Amazon, TP-Link Mesh Deco X50 Wifi-6 1-Pack, $1,499.00, a las 15:49. Total gastado hoy: $1,499.00.\n\nSeguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio.\n\nCierras el año reforzando el Wi-Fi, señor: que en 2027 la señal llegue a todos los rincones y BBVA, por fin, también responda. Feliz Año Nuevo. Que descanses.",
+    "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
+  }
+]
