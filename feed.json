@@ -1,9 +1,1 @@
-[
-  {
-    "uid": "urn:uuid:6b1221b4-f011-4a0f-8755-685542e6e301",
-    "updateDate": "2027-01-01T14:00:16Z",
-    "titleText": "Mi rutina matutina",
-    "mainText": "Buenos días, Luis. Esta es tu rutina matutina. Feliz Año Nuevo, señor.\n\nUso de tokens: vas en 33% de tu límite semanal gratuito, y se reinicia hoy, 1 de enero, a las 6:43 de la tarde. Año nuevo, contador casi nuevo: una eficiencia que ni yo puedo fingir que no me gusta.\n\nFechas de pago: tu calendario marca hoy el pago de tu TDC Scotiabank, pero ya quedó registrado un pago de 4,943.19 pesos el 30 de diciembre, y la fecha límite de ese estado es el 4 de enero. Solo valdría la pena verificar en la app que no quede saldo por cubrir; el recordatorio parece ya atendido.\n\nPrimer día del año y la única tarea financiera es confirmar que ya está hecha. Así sí se empieza, Luis.\n\nQue tengas buen día.",
-    "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"
-  }
-]
+[{"uid": "urn:uuid:cf26174f-eef4-4072-85b7-c11a59b6e8da", "updateDate": "2027-01-02T03:56:48Z", "titleText": "Mi rutina nocturna", "mainText": "Buenas noches, Luis. Estas son tus compras de hoy.\nPedidos en línea: Mercado Libre, Máscara Facial Led Shark Cryoglow Con Refrigeración Azul, compra 2000020537348300, monto no visible en el correo, hoy a las 14:00.\nNo llegaron avisos de compras bancarias hoy, ni compras del día anterior sin reportar, ni cancelaciones.\nTotal confirmado por correo hoy: 0 pesos, más el pedido de Mercado Libre sin monto visible.\nSeguro del carro (BBVA): Sin respuesta de BBVA todavía; seguimos esperando desde el 28 de julio.\nLa máscara llegó como protagonista del Año Nuevo; el banco, discreto como siempre.\nSi no reconoces alguna compra, puedes levantar una aclaración mañana.\nQue descanses.", "redirectionUrl": "https://github.com/LuisSoberon/mi-rutina-alexa"}]
